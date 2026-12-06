@@ -4,7 +4,7 @@ Proyecto SwiftUI para practicar Swift Concurrency con cargas de datos simuladas.
 
 ## Vista previa
 
-![Concurrency Lab ejecutándose en el simulador iOS](docs/screenshots/concurrency-lab-simulator.png)
+<img src="docs/screenshots/concurrency-lab-simulator.png" alt="Concurrency Lab ejecutándose en el simulador iOS" height="300">
 
 ## Ejecutar
 
